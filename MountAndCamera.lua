@@ -1,4 +1,4 @@
-local ZOOM_THRESHOLD = 12
+local ZOOM_THRESHOLD = 4
 local ZOOM_IN_STEPS = 8
 local ZOOM_OUT_STEPS = 7
 
