@@ -1,0 +1,4 @@
+<Bindings>
+    <Binding name="CLICK MountAndCameraButton:LeftButton" category="Mount and Camera">
+    </Binding>
+</Bindings>

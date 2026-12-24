@@ -1,0 +1,6 @@
+## Interface: 120107
+## Title: Mount and Camera
+## Notes: One key for mounts, Skyriding, and camera zoom.
+## Version: 0.1.0
+
+MountAndCamera.lua
